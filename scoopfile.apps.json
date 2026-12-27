@@ -15,6 +15,7 @@
         { "Name": "nano", "Source": "main" },
         { "Name": "typst", "Source": "main" },
         { "Name": "discord", "Source": "extras" },
+        { "Name": "bitwarden-oss", "Source": "extras" },
         { "Name": "geekuninstaller", "Source": "extras" },
         { "Name": "memreduct", "Source": "extras" },
         { "Name": "obs-studio", "Source": "extras" },

@@ -29,6 +29,8 @@
         { "Name": "direnv", "Source": "main" },
         { "Name": "nu", "Source": "main" },
         { "Name": "mise", "Source": "main" },
+        { "Name": "bitwarden-cli", "Source": "main" },
+        { "Name": "bitwarden-secrets-manager-cli", "Source": "main" },
         { "Name": "lazygit", "Source": "extras" },
         { "Name": "CascadiaCode-NF", "Source": "nerd-fonts" },
         { "Name": "cutver-plugins", "Source": "row" }

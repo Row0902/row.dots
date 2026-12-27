@@ -1,0 +1,12 @@
+Host github.com
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/id_ed25519.pub
+    IdentitiesOnly yes
+    KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512
+
+Host colmena
+    HostName colmena
+    User deploy
+    IdentityFile ~/.ssh/contabo_rsa.pub
+    IdentitiesOnly yes

@@ -15,6 +15,14 @@
 {{- end }}
 
     untrackedCache = true
+{{- if eq .chezmoi.os "windows" }}
+{{- $scoopSsh := joinPath .chezmoi.homeDir "scoop/apps/openssh/current/ssh.exe" }}
+{{- if stat $scoopSsh }}
+    sshCommand = {{ $scoopSsh | replace "\\" "/" }}
+{{- else }}
+    sshCommand = C:/Windows/System32/OpenSSH/ssh.exe
+{{- end }}
+{{- end }}
 
 [init]
     defaultBranch = {{ .git.default_branch }}

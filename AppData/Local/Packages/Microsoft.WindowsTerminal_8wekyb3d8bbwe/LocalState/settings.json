@@ -5,7 +5,7 @@
     "copyFormatting": "none",
     "copyOnSelect": false,
     "defaultProfile": "{52183e5d-ff56-4765-8747-d557883710b4}",
-    "keybindings": 
+    "keybindings":
     [
         {
             "id": "Terminal.CopyToClipboard",
@@ -20,25 +20,25 @@
             "keys": "alt+shift+d"
         }
     ],
-    "newTabMenu": 
+    "newTabMenu":
     [
         {
             "type": "remainingProfiles"
         }
     ],
-    "profiles": 
+    "profiles":
     {
-        "defaults": 
+        "defaults":
         {
             "colorScheme": "One Half Dark",
-            "font": 
+            "font":
             {
                 "face": "CaskaydiaCove Nerd Font"
             },
             "startingDirectory": null,
             "useAcrylic": true
         },
-        "list": 
+        "list":
         [
             {
                 "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
@@ -89,6 +89,18 @@
                 "hidden": false,
                 "name": "Developer PowerShell for VS 2022",
                 "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "guid": "{3fc2980b-919c-51c4-a786-cf1e91140c19}",
+                "hidden": false,
+                "name": "nod-698a3d96325f",
+                "source": "Microsoft.WSL"
+            },
+            {
+                "guid": "{7c6ab49e-0093-58ec-9036-c93a1656b6d7}",
+                "hidden": false,
+                "name": "podman-machine-default",
+                "source": "Microsoft.WSL"
             }
         ]
     },
